@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>appraisal_guide_opener</ID>
+  <Name>Appraisal Guide Opener</Name>
+  <Author>PtrkPtrk</Author>
+  <ModVersion>1.1.1</ModVersion>
+  <Description>Opens the matching appraisal guide document when you use the magnifying glass on an item, if you own that guide, and closes it when the inspection ends.</Description>
+  <GameVersions>
+    <Version>1.0.1.5</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>AppraisalGuideOpener.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
